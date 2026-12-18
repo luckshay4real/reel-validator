@@ -18,7 +18,7 @@ Paste your reel draft and say: "check this reel". The first time, it asks who th
 
 ## What it checks
 
-Hook in the first 3 seconds, proof by 10s, AI-sounding lines, length vs clarity, one idea, facts, CTA, completeness, fresh angle, first frame, what the comment earns, and a reason to follow.
+The hook in the first 3 seconds, AI-sounding lines, whether someone would send it to a friend, length and loops, one idea, facts, the CTA, completeness, freshness and headline, the silent first frame, what the comment earns, and a reason to follow.
 
 A PASS means the reel is ready to post. It is not a views forecast.
 
